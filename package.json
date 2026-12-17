@@ -1,0 +1,15 @@
+{
+  "name": "ara1137-vision-diary",
+  "version": "1.0.0",
+  "description": "Vision Diary (Diário de Visão): local diary of vision clarity, symptoms and screen time — per-eye averages, symptom frequency, trend, worst days and urgent-sign alerts. Trilingual EN/PT/ES, zero dependencies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
