@@ -1,0 +1,7 @@
+{"entries":[
+ {"date":"2026-12-08","eye":"both","clarity":8.5,"symptoms":[],"screenHours":5,"notes":"Good day."},
+ {"date":"2026-12-09","eye":"left","clarity":7,"symptoms":["dryness","eyeStrain"],"screenHours":9,"notes":""},
+ {"date":"2026-12-10","eye":"right","clarity":8,"symptoms":["itching"],"screenHours":6,"notes":""},
+ {"date":"2026-12-11","eye":"both","clarity":6.5,"symptoms":["blur","headache"],"screenHours":11,"notes":"Long screen day."},
+ {"date":"2026-12-12","eye":"both","clarity":9,"symptoms":[],"screenHours":2,"notes":"Day outside."}
+]}
